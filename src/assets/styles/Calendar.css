@@ -1,0 +1,119 @@
+/* src/assets/styles/Calendar.css */
+.calendar-page {
+  padding: var(--space-lg) 0;
+}
+
+.calendar-page .page-header {
+  margin-bottom: var(--space-xl);
+}
+
+.calendar-container {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-lg);
+}
+
+/* FullCalendar overrides */
+.fc {
+  font-family: var(--font-sans) !important;
+}
+
+.fc .fc-toolbar-title {
+  font-size: var(--text-lg) !important;
+  font-weight: var(--font-semibold);
+  color: var(--color-text);
+}
+
+.fc .fc-button-primary {
+  background-color: var(--color-surface) !important;
+  border-color: var(--color-border) !important;
+  color: var(--color-text) !important;
+  font-family: var(--font-sans);
+  font-weight: var(--font-medium);
+  transition: all var(--transition);
+}
+.fc .fc-button-primary:hover {
+  background-color: var(--color-brown-medium) !important;
+  border-color: var(--color-brown-medium) !important;
+  color: #fff !important;
+}
+.fc .fc-button-primary.fc-button-active {
+  background-color: var(--color-green-medium) !important;
+  border-color: var(--color-green-medium) !important;
+  color: #fff !important;
+}
+
+.fc .fc-daygrid-day.fc-day-today {
+  background-color: rgba(107, 142, 35, 0.06) !important;
+}
+
+.fc .fc-daygrid-day-number {
+  color: var(--color-text);
+  font-size: var(--text-sm);
+}
+
+.fc .fc-col-header-cell-cushion {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-medium);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.fc .fc-event {
+  border-radius: var(--radius-sm);
+  padding: 2px 6px;
+  font-size: var(--text-xs);
+  cursor: pointer;
+  border: none;
+}
+
+.fc .fc-daygrid-event {
+  margin: 1px 4px;
+}
+
+.fc .fc-list-event:hover td {
+  background-color: var(--color-surface);
+}
+
+.fc .fc-list-day-cushion {
+  background-color: var(--color-surface);
+}
+
+/* Legend */
+.legend {
+  margin-top: var(--space-lg);
+  padding: var(--space-lg);
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.legend h3 {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.legend-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.legend-item .badge {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  padding: 0;
+}

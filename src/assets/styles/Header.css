@@ -1,0 +1,206 @@
+/* src/assets/styles/Header.css */
+.header {
+  background-color: var(--color-brown-dark);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-landing {
+  background-color: transparent;
+  position: absolute;
+  width: 100%;
+}
+
+.header-landing .logo-text {
+  /* color: var(--color-text); */
+  color: antiquewhite;
+}
+.header-landing .logo-accent {
+  color: var(--color-green-medium);
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #5C3D2E;
+}
+
+/* Логотип */
+.header-logo {
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.header-logo:hover {
+  opacity: 0.9;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: var(--font-bold);
+  color: var(--color-white);
+  letter-spacing: -0.5px;
+}
+.logo-accent {
+  color: var(--color-brown-sand);
+  font-size: 16px;
+  margin-left: 2px;
+}
+
+/* Навигация */
+.header-nav {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+}
+
+.nav-item {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--color-white);
+}
+.nav-item.active {
+  background-color: var(--color-green-medium);
+  color: var(--color-white);
+}
+.nav-item.active:hover {
+  background-color: var(--color-green-dark);
+}
+
+/* Пользователь */
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-shrink: 0;
+}
+
+.user-profile-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.8);
+  transition: opacity var(--transition);
+}
+.user-profile-link:hover {
+  opacity: 0.9;
+}
+
+.user-name {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-white);
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  background: var(--color-brown-medium);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-semibold);
+  font-size: var(--text-md);
+  border: 2px solid var(--color-brown-sand);
+  transition: transform var(--transition);
+}
+.user-profile-link:hover .user-avatar {
+  transform: scale(1.05);
+}
+
+/* Кнопка выхода */
+.btn-logout {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  padding: 8px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition);
+}
+.btn-logout:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--color-white);
+}
+
+/* Кнопки авторизации */
+.auth-links {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.btn-login {
+  background: transparent;
+  color: var(--color-white);
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: var(--radius-md);
+  font-weight: var(--font-medium);
+  border: 1.5px solid var(--color-brown-sand);
+  transition: all var(--transition);
+  font-size: var(--text-sm);
+}
+.btn-login:hover {
+  background: var(--color-brown-sand);
+  color: var(--color-brown-dark);
+}
+
+.btn-register {
+  background: var(--color-green-medium);
+  color: var(--color-white);
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: var(--radius-md);
+  font-weight: var(--font-medium);
+  transition: all var(--transition);
+  font-size: var(--text-sm);
+}
+.btn-register:hover {
+  background: var(--color-green-dark);
+  transform: translateY(-1px);
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+  .nav-item { padding: 6px 10px; font-size: var(--text-xs); }
+}
+@media (max-width: 768px) {
+  .header-container {
+    padding: 0 var(--space-md);
+    flex-wrap: wrap;
+    height: auto;
+    padding: var(--space-sm) var(--space-md);
+  }
+  .header-nav {
+    order: 3;
+    width: 100%;
+    margin-top: 6px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .user-name { display: none; }
+}
+@media (max-width: 480px) {
+  .header-nav { gap: 0; }
+  .nav-item { padding: 6px 8px; font-size: 11px; }
+}

@@ -1,0 +1,31 @@
+/* src/assets/styles/SkillsSection.css */
+.skills-section {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.skills-section .section-title { margin-bottom: var(--space-lg); }
+
+.skills-category {
+  margin-bottom: var(--space-lg);
+}
+
+.skills-category:last-child { margin-bottom: 0; }
+
+.category-title {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-sm);
+}
+
+.skills-grid-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}

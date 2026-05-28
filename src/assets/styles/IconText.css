@@ -1,0 +1,13 @@
+/* src/assets/styles/IconText.css */
+.icon-text {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.icon-text .icon-img { flex-shrink: 0; }
+
+.icon-text span {
+  font-size: inherit;
+  color: inherit;
+}

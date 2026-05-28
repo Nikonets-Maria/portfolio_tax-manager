@@ -1,0 +1,92 @@
+/* src/assets/styles/variables.css */
+:root {
+  /* ===== Цветовая палитра: спокойные коричнево-зелёные тона ===== */
+
+  /* Основные */
+  --color-bg:                #FAF6F1;    /* светлый фон */
+  --color-card-bg:           #FFFFFF;    /* фон карточек */
+  --color-card-hover:        #F5F0E8;   /* ховер карточек */
+  --color-surface:           #F0EBE0;   /* поверхность */
+
+  --color-text:              #3D3229;    /* основной текст */
+  --color-text-secondary:    #7A6B5D;    /* второстепенный */
+  --color-text-tertiary:     #A89888;    /* третичный */
+
+  --color-border:            #D4C9B8;    /* границы */
+  --color-border-light:      #E8E0D4;    /* светлые границы */
+  --color-shadow:            rgba(160, 82, 45, 0.08);
+  --color-shadow-hover:      rgba(160, 82, 45, 0.15);
+
+  /* Акценты — из предоставленной палитры */
+  --color-green-light:       #90EE90;    /* светло-зелёный */
+  --color-green-medium:      #6B8E23;    /* оливковый */
+  --color-green-dark:        #556B2F;    /* тёмно-оливковый */
+
+  --color-brown-sand:        #BDB76B;    /* песочный / хаки */
+  --color-brown-medium:      #A0522D;    /* сиенна */
+  --color-brown-light:       #DEB887;    /* бёрли-вуд */
+
+  /* Статусы */
+  --color-success:           #6B8E23;
+  --color-warning:           #BDB76B;
+  --color-error:             #C65D53;
+  --color-info:              #A0522D;
+
+  /* Тема (светлая по умолчанию) */
+  --color-parchment:         #FAF6F1;
+  --color-parchment-dark:    #F0EBE0;
+  --color-white:             #FFFFFF;
+  --color-brown-dark:        #5C3D2E;
+
+  /* Тени */
+  --shadow-sm:   0 1px 3px rgba(160, 82, 45, 0.08);
+  --shadow-md:   0 4px 12px rgba(160, 82, 45, 0.1);
+  --shadow-lg:   0 8px 30px rgba(160, 82, 45, 0.12);
+
+  /* Радиусы */
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   16px;
+  --radius-xl:   20px;
+  --radius-full: 9999px;
+
+  /* Отступы */
+  --space-xs:   4px;
+  --space-sm:   8px;
+  --space-md:   16px;
+  --space-lg:   24px;
+  --space-xl:   32px;
+  --space-2xl:  48px;
+  --space-3xl:  64px;
+
+  /* Типографика */
+  --font-sans:  'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono:  'Cascadia Code', 'Fira Code', monospace;
+
+  --text-xs:    12px;
+  --text-sm:    14px;
+  --text-md:    16px;
+  --text-lg:    18px;
+  --text-xl:    22px;
+  --text-2xl:   26px;
+  --text-3xl:   34px;
+  --text-4xl:   42px;
+
+  --font-normal:   400;
+  --font-medium:   500;
+  --font-semibold: 600;
+  --font-bold:     700;
+  --font-extrabold:800;
+
+  /* Переходы */
+  --transition: 0.2s ease;
+
+  /* Приоритеты задач */
+  --priority-high:   #C65D53;
+  --priority-medium: #A0522D;
+  --priority-low:    #6B8E23;
+
+  --status-todo:        #BDB76B;
+  --status-progress:    #A0522D;
+  --status-done:        #6B8E23;
+}

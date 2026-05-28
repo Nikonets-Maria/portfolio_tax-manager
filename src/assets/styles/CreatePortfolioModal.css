@@ -1,0 +1,55 @@
+/* src/assets/styles/CreatePortfolioModal.css */
+.create-portfolio-modal {
+  max-width: 560px;
+}
+
+.steps-indicator {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.step-number {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-tertiary);
+  transition: all var(--transition);
+}
+
+.step.active .step-number {
+  background: var(--color-green-medium);
+  border-color: var(--color-green-medium);
+  color: #fff;
+}
+
+.step-label {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+}
+
+.step.active .step-label {
+  color: var(--color-green-dark);
+  font-weight: var(--font-medium);
+}
+
+.step-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}

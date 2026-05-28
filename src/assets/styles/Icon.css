@@ -1,0 +1,12 @@
+/* src/assets/styles/Icon.css */
+.icon-img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.icon-img.small { width: 16px; height: 16px; }
+.icon-img.medium { width: 32px; height: 32px; }
+.icon-img.large { width: 48px; height: 48px; }

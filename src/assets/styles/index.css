@@ -1,0 +1,31 @@
+/* src/assets/styles/index.css */
+/* Главный файл стилей — все импорты здесь */
+
+@import './base.css';
+
+/* Стили компонентов — импортируются в соответствующих JSX,
+   но для независимости от порядка загрузки CSS */
+@import './Header.css';
+@import './Home.css';
+@import './Dashboard.css';
+@import './Profile.css';
+@import './Projects.css';
+@import './Tasks.css';
+@import './Calendar.css';
+@import './PublicPortfolio.css';
+@import './Landing.css';
+@import './PortfolioCatalog.css';
+
+/* Стили модальных окон и компонентов */
+@import './TaskModal.css';
+@import './CreatePortfolioModal.css';
+@import './HeroSection.css';
+@import './ProjectsSection.css';
+@import './SkillsSection.css';
+@import './ProjectCard.css';
+@import './SkillBadge.css';
+
+/* UI компоненты */
+@import './Icon.css';
+@import './IconText.css';
+@import './LoadingSpinner.css';
